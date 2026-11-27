@@ -64,7 +64,7 @@ export const currentMembers = [
     new Member("Maja", "Kosiarski", null, "https://www.linkedin.com/in/maja-kosiarski-227194297/"),
 
     new Member("Amr", "Ramadan", amr, null),
-    new Member("Frederic", "Ndjiki-Nya", frederic, null),
+    new Member("Frederic", "Ndjiki-Nya", frederic, "https://www.linkedin.com/in/frederic-ndjiki-nya-736b3a40b"),
     new Member("Louis", "Pfeiffer", louis, "https://www.linkedin.com/in/louis-bennet-pfeiffer"),
     new Member("Lukasz", "Sztukiewicz", lukas, "https://www.linkedin.com/in/lukaszsztukiewicz"),
     new Member("Michael", "Samjatin", michael, "https://www.linkedin.com/in/michael-samjatin"),
