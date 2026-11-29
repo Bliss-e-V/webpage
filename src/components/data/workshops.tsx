@@ -9,6 +9,7 @@ import quantcoLogo from "../../images/logos/quantco.png";
 import jetbrainsLogo from "../../images/logos/jetbrains-white.svg";
 import gResearchLogo from "../../images/logos/g-research-dark-bg.svg";
 import junaLogo from "../../images/logos/juna-white.svg";
+import volkswagenLogo from "../../images/logos/volkswagen-white.svg";
 
 export type WorkshopTag = {
     label: string;
@@ -50,4 +51,28 @@ export const workshops = [
     new Workshop(new Date("2026-06-03"), "BLISS x juna.ai: The Heuristic Scientist: Open-Ended Algorithm Discovery with LLMs", "Dr. Nima Siboni", "juna.ai", "https://luma.com/7zfk3orp?utm_source=blisswebsite", "A hands-on workshop on using LLMs as 'heuristic scientists' for open-ended algorithm discovery: generating candidate strategies, turning ideas into executable code, evaluating them with simulations or benchmarks, and refining them through feedback. Participants will build their own small discovery loop and explore the trade-offs between creativity and control, exploration and verification, automation and human judgment.", false, junaLogo),
     new Workshop(new Date("2026-06-10"), "BLISS x QuantCo: Build Your Own AI Agent", "Moritz Wilksch, Pavel Zwerschke", "QuantCo", "https://luma.com/brvtw0jd?utm_source=blisswebsite", "A hands-on session transitioning from theory to practice by building a custom AI agent. Start with language model APIs, then create an agent that automates complex document workflows—equipping a model with tools to write, compile, and iteratively fix layout issues in markup code.", false, quantcoLogo),
     new Workshop(new Date("2026-06-24"), "BLISS x dida: Theory Meets Practice #5: AI for Precision Medicine: From Foundation Models to Tumor Tissue Profiling in Computational Pathology", "Lukas Ruff, Christina Embacher, Jonas Dippel, Maaike Galama", "dida and Aignostics", "https://luma.com/zzuvu98h?utm_source=blisswebsite", "Digital pathology turns stained tissue slides into gigapixel images — a uniquely demanding frontier for machine learning. Aignostics walks you from core ML research to real-world application: digital pathology fundamentals, building robust pathology foundation models, and hands-on tumor microenvironment profiling with OpenTME and TME Studio.", false, didaLogo, undefined, "vvbf_VSNSco"),
+    new Workshop(
+        new Date("2026-12-09"),
+        "BLISS x Volkswagen: AI in Business – Redesigning Work & Human-AI Collaboration",
+        "",
+        "Volkswagen",
+        "https://platform.bliss.berlin/events/volkswagen-x-bliss-workshop-659dd3?utm_source=blisswebsite",
+        `Explore how teams share work and make decisions when AI agents join them. Work through practical scenarios with other students and meet the Volkswagen team afterwards.
+
+Applications are open to bachelor’s students in their third semester or later and to master’s students. While the event is in English, German proficiency at B1/B2 level or above is required.`,
+        false,
+        volkswagenLogo,
+    ),
+    new Workshop(
+        new Date("2027-02-03"),
+        "BLISS x QuantCo: Build Your Own AI Agent",
+        "Moritz Wilksch, Pavel Zwerschke",
+        "QuantCo",
+        "https://platform.bliss.berlin/events/bliss-x-quantco-workshop-17a976?utm_source=blisswebsite",
+        `Build an AI agent that turns a document mockup into a finished layout. In a live coding session, you’ll use a language model API to write markup, compile it and fix layout errors.
+
+The workshop lasts about two hours, followed by networking at QuantCo. Open to current bachelor’s, master’s and PhD students.`,
+        false,
+        quantcoLogo,
+    ),
 ];
