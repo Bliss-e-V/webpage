@@ -633,7 +633,7 @@ export const speakers = [
         "Large language models, the AI systems behind today’s chatbots, were never designed to resemble the human brain. Yet the parallels run surprisingly deep. In this talk, I will walk you through our recent work on how artificial and natural intelligence relate, guided by three questions: How similar are AI models to the human brain? What makes a model brain-like? And what does it take to model not just language, but also higher-cognition and the whole brain? We will see how switching off the ‘language network’ of an AI model breaks its language abilities, how a model that reads can be made dyslexic, and how a model laid out like the brain’s surface led us to discover new brain regions. Together, these results show how AI can become a tool for understanding the brain, and how the brain can guide the design of more interpretable AI.",
         "Badr AlKhamissi is a PhD candidate at EPFL in Switzerland, working at the intersection of AI and neuroscience. He builds AI models inspired by how the human brain is organized, making them more transparent and easier to control, and studies how AI can help us understand human cognition. His papers have been featured at leading AI conferences and covered by the international press. He has also done research at Google DeepMind, Meta AI and Sony AI, and holds degrees from Goldsmiths, University of London, and the American University in Cairo.",
         epflImg,
-        "",
+        "Vxr9oB7B2e0",
         [],
         false,
         "https://luma.com/j2k7yyd4",
