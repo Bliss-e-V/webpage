@@ -667,10 +667,11 @@ const papers = [
         "https://arxiv.org/abs/1808.04355",
         curiosityDrivenLearningImage,
         new Date("2026-12-07"),
-        blissLumaCalendar,
+        "https://luma.com/ovxqenr1",
         false,
         "What happens if a reinforcement learning agent gets no reward from the environment at all, only its own curiosity? This paper trains agents purely on the error of predicting the consequences of their own actions, across 54 environments including Atari, Super Mario Bros. and 3D navigation. Curiosity alone gets surprisingly far, often tracking the games' real scores, and the paper also shows where it breaks: a TV that randomly switches channels is endlessly interesting to a curious agent and drastically slows its learning.\n\n" +
             "Leo Pinetzki hosts the session. We start with a short walkthrough of the curiosity setup and the main results, then open the floor for discussion.",
+        tuMarLocation,
     ),
     new Paper("Paper to be announced", [], blissLumaCalendar, tbaImage, new Date("2027-01-18")),
     new Paper("Paper to be announced", [], blissLumaCalendar, tbaImage, new Date("2027-02-01")),
