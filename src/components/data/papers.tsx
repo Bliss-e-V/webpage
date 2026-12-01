@@ -90,6 +90,7 @@ import sonicboomImage from "../../images/posts/images/20260629_sonicboom.png";
 import dexforceImage from "../../images/posts/images/20260706_dexforce.png";
 import coupledParticleFiltersImage from "../../images/posts/images/20260713_coupled-particle-filters.png";
 import aiControlImage from "../../images/posts/images/20261123_ai-control.png";
+import curiosityDrivenLearningImage from "../../images/posts/images/20261207_curiosity-driven-learning.png";
 import tbaImage from "../../images/posts/images/tba.png";
 
 export class Paper {
@@ -653,7 +654,24 @@ const papers = [
         "The paper that started the AI control agenda: instead of making a powerful model trustworthy, it asks how to use it safely even if it deliberately tries to cause harm. In a coding testbed, a red team makes GPT-4 sneak backdoors into its solutions, while protocols using the weaker but trusted GPT-3.5 and limited human review try to catch them.\n\n" +
             "We start with a short walkthrough of the setup and the main safety protocols, then open the floor for discussion. Reading the abstract, introduction and discussion is enough to join in.",
     ),
-    new Paper("Paper to be announced", [], blissLumaCalendar, tbaImage, new Date("2026-12-07")),
+    new Paper(
+        "Large-Scale Study of Curiosity-Driven Learning",
+        [
+            "Yuri Burda",
+            "Harri Edwards",
+            "Deepak Pathak",
+            "Amos Storkey",
+            "Trevor Darrell",
+            "Alexei A. Efros",
+        ],
+        "https://arxiv.org/abs/1808.04355",
+        curiosityDrivenLearningImage,
+        new Date("2026-12-07"),
+        blissLumaCalendar,
+        false,
+        "What happens if a reinforcement learning agent gets no reward from the environment at all, only its own curiosity? This paper trains agents purely on the error of predicting the consequences of their own actions, across 54 environments including Atari, Super Mario Bros. and 3D navigation. Curiosity alone gets surprisingly far, often tracking the games' real scores, and the paper also shows where it breaks: a TV that randomly switches channels is endlessly interesting to a curious agent and drastically slows its learning.\n\n" +
+            "Leo Pinetzki hosts the session. We start with a short walkthrough of the curiosity setup and the main results, then open the floor for discussion.",
+    ),
     new Paper("Paper to be announced", [], blissLumaCalendar, tbaImage, new Date("2027-01-18")),
     new Paper("Paper to be announced", [], blissLumaCalendar, tbaImage, new Date("2027-02-01")),
 ];
