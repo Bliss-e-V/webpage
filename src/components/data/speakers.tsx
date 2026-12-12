@@ -25,6 +25,7 @@ import mpiIsImg from "../../images/logos/mpi-is.webp";
 import imperialImg from "../../images/logos/imperial-white.svg";
 import uclImg from "../../images/logos/ucl-white.svg";
 import epflImg from "../../images/logos/epfl.svg";
+import bifoldImg from "../../images/logos/bifold.png";
 
 export class Speaker {
     constructor(
@@ -671,13 +672,13 @@ export const speakers = [
 
     new Speaker(
         new Date("2026-12-15"),
-        "Algorithmic Geometry of Flexible Cognition in Brains and AI",
-        "Ida Momennejad",
-        "Microsoft Research",
+        "Model Understanding Across Explanation Levels",
+        "Oliver Eberle",
+        "TU Berlin, BIFOLD",
         "https://www.meetup.com/bliss-speaker-series/events/316827574",
-        "",
-        "Ida Momennejad is a Principal Researcher in Reinforcement Learning at Microsoft Research in New York City. As a cognitive neuroscientist and AI researcher, she studies memory and planning in brains and AI.",
-        microsoftImg,
+        "How do modern AI systems solve complex reasoning tasks, and how do they organize the underlying computational processes? This talk provides an overview of my research on explainable AI and interpretability methods for (i) uncovering internal model mechanisms, (ii) evaluating and aligning the strategies they implement, and ultimately (iii) steering their capabilities and behaviors. By studying model mechanisms across multiple levels of abstraction, this research links input features, latent representations, feature interactions, and algorithmic primitives to observed model behaviors and failure modes. This multilevel perspective offers insights into how systems process information, generalize across tasks, and perform complex reasoning, for example on structured graph problems. Beyond understanding and controlling AI systems, these methods also create opportunities for scientific discovery: in collaboration with historians of science, we use data-efficient and explainable AI to study the development of scientific knowledge across early modern sources.",
+        "Oliver Eberle is a Principal Researcher at TU Berlin and BIFOLD, where he works on the foundations of explainable AI, model interpretability, and XAI-driven scientific discovery.",
+        bifoldImg,
         "",
         [],
         false,
